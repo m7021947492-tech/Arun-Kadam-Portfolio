@@ -1,24 +1,16 @@
 import { Navbar } from "@/components/navbar";
 import { motion } from "framer-motion";
-import { Mail, Phone, Globe, Instagram, Facebook, Linkedin, Youtube } from "lucide-react";
-import actorPortrait1 from "@assets/stock_images/professional_actor_h_35deb229.jpg";
-import actorPortrait2 from "@assets/stock_images/professional_actor_h_28b53aee.jpg";
-import stagePerf1 from "@assets/stock_images/theatre_stage_perfor_3962ac7b.jpg";
-import stagePerf2 from "@assets/stock_images/theatre_stage_perfor_e2165775.jpg";
-import filmScene1 from "@assets/stock_images/film_movie_scene_act_e5a3f91d.jpg";
-import filmScene2 from "@assets/stock_images/film_movie_scene_act_60ba814c.jpg";
-import comedyPerf1 from "@assets/stock_images/comedy_acting_perfor_443066be.jpg";
-import comedyPerf2 from "@assets/stock_images/comedy_acting_perfor_dd1686ab.jpg";
+import { Mail, Phone, Globe, Instagram, Facebook, Linkedin, Youtube, Image as ImageIcon } from "lucide-react";
 
 const galleryImages = [
-  { id: 1, title: "Stage Performance", category: "theatre", image: stagePerf1 },
-  { id: 2, title: "Film Moment", category: "film", image: filmScene1 },
-  { id: 3, title: "Comedy Scene", category: "comedy", image: comedyPerf1 },
-  { id: 4, title: "Character Portrait", category: "portrait", image: actorPortrait1 },
-  { id: 5, title: "Theatre Spotlight", category: "theatre", image: stagePerf2 },
-  { id: 6, title: "Dramatic Expression", category: "film", image: filmScene2 },
-  { id: 7, title: "Comic Timing", category: "comedy", image: comedyPerf2 },
-  { id: 8, title: "Professional Portrait", category: "portrait", image: actorPortrait2 },
+  { id: 1, title: "Stage Performance", category: "theatre" },
+  { id: 2, title: "Film Moment", category: "film" },
+  { id: 3, title: "Comedy Scene", category: "comedy" },
+  { id: 4, title: "Character Portrait", category: "portrait" },
+  { id: 5, title: "Theatre Spotlight", category: "theatre" },
+  { id: 6, title: "Dramatic Expression", category: "film" },
+  { id: 7, title: "Comic Timing", category: "comedy" },
+  { id: 8, title: "Professional Portrait", category: "portrait" },
 ];
 
 const socialLinks = [
@@ -110,18 +102,18 @@ export default function Gallery() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="group relative overflow-hidden rounded-lg aspect-square bg-secondary/50 border border-white/10 hover:border-gold/50 transition-all duration-300"
               >
-                {/* Image */}
-                <img
-                  src={image.image}
-                  alt={image.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
-                />
+                {/* Placeholder */}
+                <div className="w-full h-full bg-gradient-to-br from-gold/10 to-primary/10 flex flex-col items-center justify-center gap-3">
+                  <ImageIcon className="w-12 h-12 text-gold/60" />
+                  <p className="text-gold/80 font-display text-sm font-semibold text-center px-4">{image.title}</p>
+                  <p className="text-muted-foreground text-xs capitalize">{image.category}</p>
+                </div>
 
                 {/* Hover overlay */}
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
                   <div className="text-center">
-                    <p className="text-foreground font-semibold text-lg">{image.title}</p>
-                    <p className="text-muted-foreground text-sm mt-2 capitalize">{image.category}</p>
+                    <p className="text-foreground font-semibold text-lg">Add your photo</p>
+                    <p className="text-muted-foreground text-sm mt-2">{image.category}</p>
                   </div>
                 </div>
               </motion.div>
