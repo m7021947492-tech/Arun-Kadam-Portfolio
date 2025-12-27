@@ -36,7 +36,7 @@ const socialLinks = [
   {
     name: "Instagram",
     icon: <Instagram className="w-6 h-6" />,
-    link: "https://instagram.com",
+    link: "https://instagram.com/ladka.dadus",
     color: "hover:text-pink-500",
     target: "_blank",
   },
