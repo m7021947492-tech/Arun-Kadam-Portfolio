@@ -42,72 +42,56 @@ async function seedDatabase() {
 
   const projects = [
     // Marathi Films
-    { category: "Marathi Film", title: "Jugad" },
-    { category: "Marathi Film", title: "Yere Yere Paisa" },
-    { category: "Marathi Film", title: "Paisach Paisa" },
-    { category: "Marathi Film", title: "Jalsa" },
-    { category: "Marathi Film", title: "Kuber" },
-    { category: "Marathi Film", title: "Nana Mama" },
-    { category: "Marathi Film", title: "Garud" },
-    { category: "Marathi Film", title: "Dhav Dhav" },
-    { category: "Marathi Film", title: "Tata Birla Ani Laila" },
-    { category: "Marathi Film", title: "Janata Janardan" },
-    { category: "Marathi Film", title: "Sasubai Geli Chorila" },
+    { category: "marathi_film", title: "Jugad" },
+    { category: "marathi_film", title: "Yere Yere Paisa" },
+    { category: "marathi_film", title: "Paisach Paisa" },
+    { category: "marathi_film", title: "Jalsa" },
+    { category: "marathi_film", title: "Kuber" },
+    { category: "marathi_film", title: "Nana Mama" },
+    { category: "marathi_film", title: "Garud" },
+    { category: "marathi_film", title: "Dhav Dhav" },
+    { category: "marathi_film", title: "Tata Birla Ani Laila" },
+    { category: "marathi_film", title: "Janata Janardan" },
+    { category: "marathi_film", title: "Sasubai Geli Chorila" },
 
     // Hindi Films
-    { category: "Hindi Film", title: "Pran Jaye Par Shaan Na Jaye" },
-    { category: "Hindi Film", title: "Hathyar" },
-    { category: "Hindi Film", title: "Kafila" },
-    { category: "Hindi Film", title: "Dil Toh Baccha Hai Ji" },
-    { category: "Hindi Film", title: "Chalo Dilli" },
+    { category: "hindi_film", title: "Pran Jaye Par Shaan Na Jaye" },
+    { category: "hindi_film", title: "Hathyar" },
+    { category: "hindi_film", title: "Kafila" },
+    { category: "hindi_film", title: "Dil Toh Baccha Hai Ji" },
+    { category: "hindi_film", title: "Chalo Dilli" },
 
     // Marathi Serials
-    { category: "Marathi Serial", title: "Maharashtrachi Hasyajatra" },
-    { category: "Marathi Serial", title: "Comedy Express" },
-    { category: "Marathi Serial", title: "Comedychi Jatra" },
-    { category: "Marathi Serial", title: "Chaar Diwas Sasuche" },
-    { category: "Marathi Serial", title: "Kon Honar Marathi Crorepati" },
-    { category: "Marathi Serial", title: "Khul Ja Sim Sim" },
-    { category: "Marathi Serial", title: "Comedy Dot Com" },
+    { category: "marathi_serial", title: "Maharashtrachi Hasyajatra" },
+    { category: "marathi_serial", title: "Comedy Express" },
+    { category: "marathi_serial", title: "Comedychi Jatra" },
+    { category: "marathi_serial", title: "Chaar Diwas Sasuche" },
+    { category: "marathi_serial", title: "Kon Honar Marathi Crorepati" },
+    { category: "marathi_serial", title: "Khul Ja Sim Sim" },
+    { category: "marathi_serial", title: "Comedy Dot Com" },
 
     // Hindi Serials
-    { category: "Hindi Serial", title: "Taarak Mehta Ka Ooltah Chashmah" },
-    { category: "Hindi Serial", title: "Tu Tu Main Main" },
-    { category: "Hindi Serial", title: "Sahib Biwi Aur TV" },
-    { category: "Hindi Serial", title: "Family No. 1" },
-    { category: "Hindi Serial", title: "Kehta Hai Dil" },
+    { category: "hindi_serial", title: "Taarak Mehta Ka Ooltah Chashmah" },
+    { category: "hindi_serial", title: "Tu Tu Main Main" },
+    { category: "hindi_serial", title: "Sahib Biwi Aur TV" },
+    { category: "hindi_serial", title: "Family No. 1" },
+    { category: "hindi_serial", title: "Kehta Hai Dil" },
 
     // Web Series
-    { category: "Web Series", title: "Rait (Hindi)" },
+    { category: "web_series", title: "Rait (Hindi)" },
 
     // Theatre
-    { category: "Theatre", title: "Maharashtra Chi Lokdhara", details: "Dir. Shahir Sable" },
-    { category: "Theatre", title: "Natarang", details: "Dir. Sayaji Shinde" },
-    { category: "Theatre", title: "Lekure Udand Zhali" },
-    { category: "Theatre", title: "Bakri" },
-    { category: "Theatre", title: "Paisach Paisa" },
-    { category: "Theatre", title: "Mr. & Mrs. 36" },
-
-    // Directed Plays
-    { category: "Directed Play", title: "Gadhvach Lagn" },
-    { category: "Directed Play", title: "Vanj Mati" },
-    { category: "Directed Play", title: "Fountain Company" },
-    { category: "Directed Play", title: "Paisach Paisa" },
-
-    // Ads
-    { category: "Advertisement", title: "Rupit Mix Cement" },
-    { category: "Advertisement", title: "JM Mutual Fund" },
-    { category: "Advertisement", title: "Philips" },
-    { category: "Advertisement", title: "Zandu" },
-    { category: "Advertisement", title: "Castrol" },
-    { category: "Advertisement", title: "Super Max Lotto" },
-    { category: "Advertisement", title: "MTV Promo", details: "Actor & Assistant Director" },
-    { category: "Advertisement", title: "50-50" },
+    { category: "theatre", title: "Maharashtra Chi Lokdhara", details: "Dir. Shahir Sable" },
+    { category: "theatre", title: "Natarang", details: "Dir. Sayaji Shinde" },
+    { category: "theatre", title: "Lekure Udand Zhali" },
+    { category: "theatre", title: "Bakri" },
+    { category: "theatre", title: "Paisach Paisa" },
+    { category: "theatre", title: "Mr. & Mrs. 36" },
 
     // Awards
-    { category: "Award", title: "P. B. Bhave Smruti Ekankika Competition", year: "1991", details: "Best Actor" },
-    { category: "Award", title: "Suphala Trophy (RCF) Ekankika", year: "1992", details: "Best Actor" },
-    { category: "Award", title: "Bharatiya Lok Kala Sangh, Mumbai", year: "1993", details: "Best Comic Actor" },
+    { category: "award", title: "P. B. Bhave Smruti Ekankika Competition", year: "1991", details: "Best Actor" },
+    { category: "award", title: "Suphala Trophy (RCF) Ekankika", year: "1992", details: "Best Actor" },
+    { category: "award", title: "Bharatiya Lok Kala Sangh, Mumbai", year: "1993", details: "Best Comic Actor" },
   ];
 
   for (const project of projects) {
