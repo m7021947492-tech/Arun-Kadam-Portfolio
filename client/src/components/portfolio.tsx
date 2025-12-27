@@ -80,11 +80,13 @@ export function Portfolio() {
                         {project.title}
                       </CardTitle>
                     </CardHeader>
-                    <CardContent>
-                      <p className="text-muted-foreground text-sm leading-relaxed">
-                        {project.details || "Featured role in this production."}
-                      </p>
-                    </CardContent>
+                    {project.details && (
+                      <CardContent>
+                        <p className="text-muted-foreground text-sm leading-relaxed">
+                          {project.details}
+                        </p>
+                      </CardContent>
+                    )}
                     
                     {/* Decorative shimmer effect on hover */}
                     <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000 pointer-events-none" />
