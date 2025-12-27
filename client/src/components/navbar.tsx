@@ -7,6 +7,7 @@ const links = [
   { href: "#home", label: "Home" },
   { href: "#about", label: "About" },
   { href: "#work", label: "Portfolio" },
+  { href: "/gallery", label: "Gallery", external: true },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -47,14 +48,24 @@ export function Navbar() {
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-8">
           {links.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={(e) => scrollToSection(e, link.href)}
-              className="text-sm font-medium uppercase tracking-wider text-muted-foreground hover:text-primary transition-colors"
-            >
-              {link.label}
-            </a>
+            link.external ? (
+              <a
+                key={link.href}
+                href={link.href}
+                className="text-sm font-medium uppercase tracking-wider text-muted-foreground hover:text-primary transition-colors"
+              >
+                {link.label}
+              </a>
+            ) : (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={(e) => scrollToSection(e, link.href)}
+                className="text-sm font-medium uppercase tracking-wider text-muted-foreground hover:text-primary transition-colors"
+              >
+                {link.label}
+              </a>
+            )
           ))}
           <a
             href="#contact"
@@ -85,14 +96,24 @@ export function Navbar() {
           >
             <div className="flex flex-col p-4 gap-4">
               {links.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  onClick={(e) => scrollToSection(e, link.href)}
-                  className="text-lg font-display text-foreground hover:text-primary py-2 block text-center"
-                >
-                  {link.label}
-                </a>
+                link.external ? (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    className="text-lg font-display text-foreground hover:text-primary py-2 block text-center"
+                  >
+                    {link.label}
+                  </a>
+                ) : (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    onClick={(e) => scrollToSection(e, link.href)}
+                    className="text-lg font-display text-foreground hover:text-primary py-2 block text-center"
+                  >
+                    {link.label}
+                  </a>
+                )
               ))}
             </div>
           </motion.div>
