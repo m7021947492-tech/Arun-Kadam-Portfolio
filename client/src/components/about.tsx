@@ -75,11 +75,11 @@ export function About() {
             ))}
             
             {/* Actor Image with Quote */}
-            <div className="col-span-1 sm:col-span-2 mt-4 relative rounded-xl overflow-hidden aspect-video group">
+            <div className="col-span-1 sm:col-span-2 mt-4 relative rounded-xl overflow-hidden min-h-[400px] group">
               <img 
                 src={actorImagePath}
                 alt="Arun Ananda Kadam"
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="w-full h-full object-contain bg-black transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">
                 <p className="text-white font-medium italic">"The stage is not just a place, it's a world."</p>
