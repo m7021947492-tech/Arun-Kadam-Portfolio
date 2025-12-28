@@ -2,6 +2,7 @@ import { SectionHeading } from "./ui/section-heading";
 import { User, Calendar, MapPin, Award, Clapperboard, Ruler } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { motion } from "framer-motion";
+import actorImagePath from "@assets/Main_Page_1766896028917.jpg";
 
 export function About() {
   const stats = [
@@ -73,12 +74,11 @@ export function About() {
               </motion.div>
             ))}
             
-            {/* Image Placeholder - Descriptive comment for Unsplash */}
-            {/* cinematic stage spotlight microphone dramatic lighting */}
+            {/* Actor Image with Quote */}
             <div className="col-span-1 sm:col-span-2 mt-4 relative rounded-xl overflow-hidden aspect-video group">
               <img 
-                src="https://pixabay.com/get/g9bd611ebdd62d6a6f79cb388cdf2ed7f9e147a2fdb3c816c8a4237b685efecfa8bc31184b79af7187e39804191da5720c0027a0ad2e0d02fd3b88ddc5db1ece0_1280.jpg" 
-                alt="Stage Performance Atmosphere"
+                src={actorImagePath}
+                alt="Arun Ananda Kadam"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">
