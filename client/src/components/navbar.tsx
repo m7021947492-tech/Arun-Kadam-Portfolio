@@ -8,7 +8,7 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#work", label: "Portfolio" },
   { href: "/gallery", label: "Gallery", external: true },
-  { href: "/vaishali-foundation", label: "Vaishali", external: true },
+  { href: "/vaishali-foundation", label: "NGO Work", external: true },
   { href: "#contact", label: "Contact" },
 ];
 
