@@ -18,7 +18,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="py-8 bg-black border-t border-white/10 text-center">
         <p className="text-muted-foreground text-sm">
-          &copy; {new Date().getFullYear()} अरुण आनंद कदम. सर्व अधिकार सुरक्षित.
+          &copy; {new Date().getFullYear()} Arun Ananda Kadam. All Rights Reserved.
         </p>
       </footer>
     </div>

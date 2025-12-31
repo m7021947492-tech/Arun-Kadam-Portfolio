@@ -6,23 +6,23 @@ export default function VaishaliFoundation() {
   const initiatives = [
     {
       icon: Heart,
-      title: "समुदाय देखभाल",
-      description: "विविध कल्याण कार्यक्रमांद्वारे स्थानिक समुदायांना समर्थन करणे"
+      title: "Community Care",
+      description: "Supporting local communities through various welfare programs and initiatives"
     },
     {
       icon: Users,
-      title: "सामाजिक कार्यक्रम",
-      description: "वंचित वर्गांसाठी सामाजिक जागरूकता आणि विकास कार्यक्रम आयोजित करणे"
+      title: "Social Programs",
+      description: "Organizing social awareness and development programs for underprivileged sections"
     },
     {
       icon: BookOpen,
-      title: "शिक्षा",
-      description: "योग्य विद्यार्थ्यांना शैक्षणिक समर्थन आणि छत्रवृत्ती प्रदान करणे"
+      title: "Education",
+      description: "Providing educational support and scholarships to deserving students"
     },
     {
       icon: Stethoscope,
-      title: "स्वास्थ्य पहल",
-      description: "स्वास्थ्य जागरूकता शिबिर आणि वैद्यकीय सहाय्य कार्यक्रम चलविणे"
+      title: "Health Initiatives",
+      description: "Running health awareness camps and medical assistance programs"
     }
   ];
 
@@ -50,11 +50,11 @@ export default function VaishaliFoundation() {
           className="relative z-10 text-center px-4"
         >
           <h1 className="text-5xl md:text-7xl font-display font-bold text-foreground mb-6 tracking-tight">
-            वैष्णवी
-            <span className="text-primary block">फाउंडेशन</span>
+            VAISHALI
+            <span className="text-primary block">FOUNDATION</span>
           </h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto font-light leading-relaxed">
-            अर्थपूर्ण पहल आणि करुणाशील कृतीद्वारे सामाजिक कल्याण आणि समुदाय विकासासाठी समर्पित
+            Dedicated to social welfare and community development through meaningful initiatives and compassionate action
           </p>
         </motion.div>
       </section>
@@ -69,9 +69,10 @@ export default function VaishaliFoundation() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl font-display font-bold text-foreground mb-6">आमच्या मिशनविषयी</h2>
+            <h2 className="text-4xl font-display font-bold text-foreground mb-6">About Our Mission</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              वैष्णवी फाउंडेशन विविध सामाजिक कल्याण कार्यक्रमांद्वारे समाजात सकारात्मक बदल आणण्यासाठी प्रतिबद्ध आहे. आम्हाला लोकांच्या जीवनात स्थायी बदल आणण्यासाठी करुणा, शिक्षा आणि समुदाय समर्थनाच्या शक्तिमध्ये विश्वास आहे.
+              Vaishali Foundation is committed to making a positive difference in society through various social welfare programs. 
+              We believe in the power of compassion, education, and community support to create lasting change in people's lives.
             </p>
           </motion.div>
         </div>
@@ -87,7 +88,7 @@ export default function VaishaliFoundation() {
             viewport={{ once: true }}
             className="text-4xl font-display font-bold text-foreground mb-16 text-center"
           >
-            आमच्या पहल
+            Our Initiatives
           </motion.h2>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -126,7 +127,7 @@ export default function VaishaliFoundation() {
             viewport={{ once: true }}
             className="text-4xl font-display font-bold text-foreground mb-16 text-center"
           >
-            गॅलेरी
+            Gallery
           </motion.h2>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -153,7 +154,7 @@ export default function VaishaliFoundation() {
 
           <div className="mt-12 text-center">
             <p className="text-muted-foreground text-lg">
-              फोटो लवकरच येणार आहेत
+              Photos coming soon
             </p>
           </div>
         </div>
@@ -168,12 +169,13 @@ export default function VaishaliFoundation() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl font-display font-bold text-foreground mb-6">सहभागी व्हा</h2>
+            <h2 className="text-4xl font-display font-bold text-foreground mb-6">Get Involved</h2>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-              आम्ही व्यक्तींचे आणि संस्थांचे समर्थन स्वागत करतो जे सकारात्मक प्रभाव निर्माण करण्याच्या आमच्या दृष्टिकोनांचा हिस्सा आहेत. आप्‍लाही कसे आमच्या मिशनमध्ये योगदान देऊ शकता हे जाणून घेण्यासाठी आमचा संपर्क करा.
+              We welcome support from individuals and organizations who share our vision of making a positive impact. 
+              Contact us to learn how you can contribute to our mission.
             </p>
             <button className="px-8 py-3 bg-primary text-primary-foreground font-semibold rounded-full hover:bg-primary/90 transition-all hover:scale-105">
-              आमचा संपर्क करा
+              Contact Us
             </button>
           </motion.div>
         </div>
@@ -182,7 +184,7 @@ export default function VaishaliFoundation() {
       {/* Footer */}
       <footer className="border-t border-white/10 py-8 px-4 bg-secondary/30">
         <div className="container mx-auto text-center text-muted-foreground text-sm">
-          <p>वैष्णवी फाउंडेशन - सामाजिक कल्याण आणि समुदाय विकासासाठी समर्पित</p>
+          <p>Vaishali Foundation - Dedicated to Social Welfare and Community Development</p>
         </div>
       </footer>
     </div>

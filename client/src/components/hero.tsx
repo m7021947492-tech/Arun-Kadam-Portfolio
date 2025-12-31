@@ -15,7 +15,7 @@ export function Hero() {
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
           <h2 className="text-primary font-medium tracking-[0.3em] uppercase mb-4 text-sm md:text-base">
-            व्यावसायिक कलाकार पोर्टफोलिओ
+            Professional Artist Portfolio
           </h2>
           <h1 className="font-display text-5xl md:text-7xl lg:text-9xl font-bold text-foreground mb-6 leading-tight">
             ARUN ANANDA <br />
@@ -24,9 +24,9 @@ export function Hero() {
             </span>
           </h1>
           <p className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light">
-            अभिनेता | हास्य कलाकार | नाटक व चित्रपट कलाकार
+            Actor | Comedian | Theatre & Film Artist
             <br />
-            <span className="text-sm opacity-80 mt-2 block">३५ वर्षांपासून पात्रांना जीवन देणारा</span>
+            <span className="text-sm opacity-80 mt-2 block">Bringing characters to life for over 35 years</span>
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -38,7 +38,7 @@ export function Hero() {
               }}
               className="px-8 py-3 bg-primary text-primary-foreground font-bold rounded-full hover:bg-white hover:text-black transition-all duration-300 transform hover:-translate-y-1 shadow-lg shadow-primary/20"
             >
-              पोर्टफोलिओ पाहा
+              View Portfolio
             </a>
             <a 
               href="#contact"
@@ -48,7 +48,7 @@ export function Hero() {
               }}
               className="px-8 py-3 border border-white/20 text-white font-medium rounded-full hover:bg-white/10 transition-all duration-300"
             >
-              संपर्क करा
+              Contact Me
             </a>
           </div>
         </motion.div>

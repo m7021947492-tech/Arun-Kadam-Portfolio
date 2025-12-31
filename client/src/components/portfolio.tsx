@@ -8,13 +8,13 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Film, Tv, Theater, Star, Video, Award } from "lucide-react";
 
 const CATEGORIES = [
-  { id: "all", label: "सर्व काम", icon: <Star className="w-4 h-4" /> },
-  { id: "marathi_film", label: "मराठी चित्रपट", icon: <Film className="w-4 h-4" /> },
-  { id: "hindi_film", label: "हिंदी चित्रपट", icon: <Film className="w-4 h-4" /> },
-  { id: "marathi_serial", label: "मराठी टीव्ही", icon: <Tv className="w-4 h-4" /> },
-  { id: "hindi_serial", label: "हिंदी टीव्ही", icon: <Tv className="w-4 h-4" /> },
-  { id: "theatre", label: "नाटक", icon: <Theater className="w-4 h-4" /> },
-  { id: "award", label: "पुरस्कार", icon: <Award className="w-4 h-4" /> },
+  { id: "all", label: "All Work", icon: <Star className="w-4 h-4" /> },
+  { id: "marathi_film", label: "Marathi Films", icon: <Film className="w-4 h-4" /> },
+  { id: "hindi_film", label: "Hindi Films", icon: <Film className="w-4 h-4" /> },
+  { id: "marathi_serial", label: "Marathi TV", icon: <Tv className="w-4 h-4" /> },
+  { id: "hindi_serial", label: "Hindi TV", icon: <Tv className="w-4 h-4" /> },
+  { id: "theatre", label: "Theatre", icon: <Theater className="w-4 h-4" /> },
+  { id: "award", label: "Awards", icon: <Award className="w-4 h-4" /> },
 ];
 
 export function Portfolio() {
@@ -28,7 +28,7 @@ export function Portfolio() {
   return (
     <section id="work" className="py-24 bg-background relative">
       <div className="container mx-auto px-4 md:px-6">
-        <SectionHeading title="निवडलेले काम" subtitle="पोर्टफोलिओ" />
+        <SectionHeading title="Selected Works" subtitle="Portfolio" />
 
         {/* Categories Scroller */}
         <div className="flex justify-center mb-12 overflow-x-auto pb-4 scrollbar-hide">
@@ -98,7 +98,7 @@ export function Portfolio() {
 
           {!isLoading && filteredProjects.length === 0 && (
             <div className="col-span-full text-center py-12 text-muted-foreground">
-              या श्रेणीमध्ये कोणते प्रकल्प सापडले नाहीत.
+              No projects found in this category.
             </div>
           )}
         </div>

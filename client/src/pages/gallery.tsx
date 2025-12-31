@@ -89,7 +89,7 @@ export default function Gallery() {
             transition={{ duration: 0.6 }}
             className="text-5xl md:text-7xl font-display font-bold mb-6 text-foreground"
           >
-            गॅलेरी
+            Gallery
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -97,7 +97,7 @@ export default function Gallery() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-xl text-muted-foreground max-w-2xl mx-auto"
           >
-            माझे नाटकीय प्रदर्शन, चित्रपट भूमिका आणि कलात्मक क्षणांची एक व्हिज्युअल यात्रा
+            A visual journey through my theatrical performances, film roles, and artistic moments
           </motion.p>
         </div>
       </section>
@@ -144,9 +144,9 @@ export default function Gallery() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-display font-bold mb-4">माझ्याशी जोडा</h2>
+            <h2 className="text-4xl md:text-5xl font-display font-bold mb-4">Connect With Me</h2>
             <p className="text-xl text-muted-foreground">
-              माझी यात्रा अनुसरा करा आणि माझ्या सोशल चॅनेलद्वारे संपर्क करा
+              Follow my journey and get in touch through my social channels
             </p>
           </motion.div>
 
