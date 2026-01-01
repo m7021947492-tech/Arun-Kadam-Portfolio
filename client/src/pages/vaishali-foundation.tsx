@@ -2,6 +2,12 @@ import { Navbar } from "@/components/navbar";
 import { motion } from "framer-motion";
 import { Heart, Users, BookOpen, Stethoscope } from "lucide-react";
 
+import img1 from "@assets/IMG-20251009-WA0101_1767274077204.jpg";
+import img2 from "@assets/20250623_163235_9f50105e-1964-40b5-8e44-d7cc7f5e55a7_1767274077208.jpg";
+import img3 from "@assets/IMG-20251008-WA0095_1767274077209.jpg";
+import img4 from "@assets/20250614_175919_IMG_9789_1767274077210.PNG";
+import img5 from "@assets/20250709_170508_fe021dee-88c0-4ddf-a01d-b8e7343e2ca3_1767274077212.jpg";
+
 export default function VaishaliFoundation() {
   const initiatives = [
     {
@@ -27,12 +33,11 @@ export default function VaishaliFoundation() {
   ];
 
   const galleryImages = [
-    { id: 1, title: "Awaiting Photos", category: "event" },
-    { id: 2, title: "Awaiting Photos", category: "event" },
-    { id: 3, title: "Awaiting Photos", category: "event" },
-    { id: 4, title: "Awaiting Photos", category: "event" },
-    { id: 5, title: "Awaiting Photos", category: "event" },
-    { id: 6, title: "Awaiting Photos", category: "event" },
+    { id: 1, title: "Health Camp", category: "Event", image: img1 },
+    { id: 2, title: "Social Awareness", category: "Program", image: img2 },
+    { id: 3, title: "Foundation Logo", category: "Identity", image: img3 },
+    { id: 4, title: "Community Support", category: "Activity", image: img4 },
+    { id: 5, title: "Medical Assistance", category: "Health", image: img5 },
   ];
 
   return (
@@ -140,13 +145,22 @@ export default function VaishaliFoundation() {
                 viewport={{ once: true }}
                 className="group relative overflow-hidden rounded-lg aspect-square bg-secondary/50 border border-white/10 hover:border-primary/50 transition-all duration-300 flex items-center justify-center"
               >
-                <div className="text-center">
-                  <p className="text-primary font-display text-lg font-semibold">
-                    {image.title}
-                  </p>
-                  <p className="text-muted-foreground text-sm mt-2 capitalize">
-                    {image.category}
-                  </p>
+                <div className="absolute inset-0">
+                  <img
+                    src={image.image}
+                    alt={image.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4">
+                    <div className="text-center">
+                      <p className="text-primary font-display text-lg font-semibold">
+                        {image.title}
+                      </p>
+                      <p className="text-white/80 text-sm mt-1 capitalize">
+                        {image.category}
+                      </p>
+                    </div>
+                  </div>
                 </div>
               </motion.div>
             ))}
@@ -154,7 +168,7 @@ export default function VaishaliFoundation() {
 
           <div className="mt-12 text-center">
             <p className="text-muted-foreground text-lg">
-              Photos coming soon
+              Dedicated to serving the community
             </p>
           </div>
         </div>
